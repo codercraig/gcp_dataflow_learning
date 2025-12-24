@@ -352,14 +352,6 @@ gcp_dataflow_learning/
 - [Beam Codelabs](https://beam.apache.org/documentation/resources/learning-resources/)
 - [Beam Katas](https://github.com/apache/beam/tree/master/learning/katas)
 
-## What Makes This Like SoundCloud's Architecture?
-
-SoundCloud and similar companies use streaming architectures with:
-- Real-time event processing (Pub/Sub)
-- Scalable data pipelines (Dataflow)
-- Cloud storage for artifacts (GCS)
-- Stream processing (Kafka)
-
 This setup gives you hands-on experience with the same technologies and patterns used in production systems.
 
 Happy Learning!
